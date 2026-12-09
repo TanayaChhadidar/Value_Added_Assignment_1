@@ -1,35 +1,17 @@
-/* 
-  Global CSS Reset:
-  Setting margins and paddings to 0 across all elements removes default browser 
-  inconsistencies. Using 'box-sizing: border-box' ensures padding and borders are 
-  included in total widths and heights, avoiding accidental horizontal scrolling.
-*/
+/* Remove default browser margin/padding and include border in element width */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* 
-  Base Page Styling:
-  Using a clean sans-serif font stack starting with 'Segoe UI' for crisp readability.
-  The light off-white background (#fafaff) creates a subtle contrast with white cards.
-*/
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     background-color: #fafaff;
     color: #1a1a2e;
 }
 
-/* =======================================================
-   Header & Navigation Bar
-======================================================= */
-
-/* 
-  The header uses Flexbox with 'space-between' to automatically distribute the 
-  logo to the far left, the navigation links to the center, and the button to the far right.
-  Padding provides breathing room around the header edges.
-*/
+/* Header: space-between puts logo on left, nav links in center, button on right */
 .header {
     display: flex;
     justify-content: space-between;
@@ -37,7 +19,6 @@ body {
     padding: 24px 80px;
 }
 
-/* Flexbox aligns the logo icon and title text horizontally with a 10px gap */
 .logo {
     display: flex;
     align-items: center;
@@ -46,19 +27,16 @@ body {
     font-weight: bold;
 }
 
-/* Fixed sizing on the logo icon to maintain clear proportions */
 .logo img {
     width: 32px;
     height: 32px;
 }
 
-/* Navigation links container: spaced out horizontally with a 32px gap between items */
 .nav-links {
     display: flex;
     gap: 32px;
 }
 
-/* Base style for nav links: removing underline and setting neutral gray color */
 .nav-links a {
     text-decoration: none;
     color: #666;
@@ -66,11 +44,7 @@ body {
     font-weight: 500;
 }
 
-/* 
-  Active navigation state:
-  Highlights the current page ('Home') with the brand purple color and a bottom border 
-  that matches the purple active indicator line in the reference design.
-*/
+/* Purple color and bottom border to show the active page */
 .nav-links a.active {
     color: #6033c9;
     font-weight: 600;
@@ -78,26 +52,17 @@ body {
     padding-bottom: 4px;
 }
 
-/* Header 'Get Started' button: styled as a solid purple pill with rounded corners */
 .btn-get-started {
     background-color: #6033c9;
     color: #ffffff;
     text-decoration: none;
     padding: 10px 22px;
-    border-radius: 8px; 
+    border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
 }
 
-/* =======================================================
-   Hero Section Layout
-======================================================= */
-
-/* 
-  Hero section container:
-  Uses Flexbox to position the text content on the left and the illustration on the right.
-  'align-items: center' keeps both sides vertically aligned with each other.
-*/
+/* Hero section: flex row keeps text and illustration side by side */
 .hero-section {
     display: flex;
     justify-content: space-between;
@@ -106,15 +71,11 @@ body {
     gap: 40px;
 }
 
-/* 
-  Constraining the left column with max-width forces the headline to break naturally 
-  into three lines: 'Practice DSA', 'Track Progress', 'Become Job Ready'.
-*/
+/* max-width keeps the text column from stretching too wide */
 .hero-left {
     max-width: 520px;
 }
 
-/* Large bold headline typography with tight line-height matching modern landing pages */
 .hero-left h1 {
     font-size: 46px;
     font-weight: 800;
@@ -122,12 +83,10 @@ body {
     color: #161824;
 }
 
-/* Applies the purple brand color specifically to the phrase 'Job Ready' */
 .purple-text {
     color: #6033c9;
 }
 
-/* Subtitle styling: muted color and line-height for comfortable reading */
 .hero-left p {
     font-size: 16px;
     color: #66667e;
@@ -136,13 +95,11 @@ body {
     margin-bottom: 30px;
 }
 
-/* Positions the primary and secondary call-to-action buttons side-by-side */
 .hero-buttons {
     display: flex;
     gap: 16px;
 }
 
-/* Primary button: solid purple background with white text and bold weight */
 .btn-primary {
     background-color: #6033c9;
     color: #ffffff;
@@ -153,7 +110,6 @@ body {
     font-size: 15px;
 }
 
-/* Secondary button: white background with purple border and purple text */
 .btn-secondary {
     background-color: #ffffff;
     color: #6033c9;
@@ -165,22 +121,13 @@ body {
     font-size: 15px;
 }
 
-/* Hero illustration graphic: scales proportionally within its container */
 .hero-right img {
     width: 100%;
     max-width: 530px;
     height: auto;
 }
 
-/* =======================================================
-   Feature Cards Section
-======================================================= */
-
-/* 
-  Features container:
-  Uses Flexbox to lay out three cards in a single row.
-  The 24px gap ensures consistent whitespace between adjacent cards.
-*/
+/* Bottom cards row */
 .features-container {
     display: flex;
     justify-content: space-between;
@@ -188,11 +135,7 @@ body {
     padding: 10px 80px 60px;
 }
 
-/* 
-  Individual Card Styling:
-  'flex: 1' makes each card take an equal share of the available width.
-  White background, light border, and soft box-shadow give the cards a modern card surface.
-*/
+/* flex: 1 makes all three cards take the exact same width */
 .card {
     flex: 1;
     background-color: #ffffff;
@@ -200,17 +143,15 @@ body {
     border-radius: 14px;
     padding: 28px 20px;
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
 }
 
-/* Uniform sizing and bottom spacing for the feature card icons */
 .card img {
     width: 44px;
     height: 44px;
     margin-bottom: 12px;
 }
 
-/* Card headline: bold, dark, and cleanly separated from the description */
 .card h3 {
     font-size: 18px;
     font-weight: 700;
@@ -218,35 +159,27 @@ body {
     margin-bottom: 6px;
 }
 
-/* Card description: small muted gray text */
 .card p {
-    font-size: 13.5px;
+    font-size: 14px;
     color: #66667e;
 }
 
-/* =======================================================
-   Responsive Media Queries
-   Ensures the design reorganizes cleanly on tablets and mobile screens
-======================================================= */
+/* Stack layout vertically on smaller screens */
 @media (max-width: 900px) {
-    /* Reduce horizontal padding on narrower screens */
     .header {
         padding: 20px 30px;
     }
 
-    /* Stack hero text and image vertically instead of side-by-side */
     .hero-section {
         flex-direction: column-reverse;
         text-align: center;
         padding: 20px 30px;
     }
 
-    /* Center the button group when the hero is stacked */
     .hero-buttons {
         justify-content: center;
     }
 
-    /* Stack the three feature cards vertically on mobile screens */
     .features-container {
         flex-direction: column;
         padding: 20px 30px 40px;
